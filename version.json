@@ -1,12 +1,13 @@
 {
-  "version": "3.4.2",
-  "displayVersionName": "Version Cyber 3.4.2",
-  "packageUrl": "https://github.com/alexmilitaryvak-ux/rus-config-donetsk-updates/releases/download/rcd-3.4.2/RUS_Config_Donetsk_3.4.2_UPDATE.zip",
-  "sha256": "2595abbd91be13a6f4b3efbb33deda78094eb52dfbc615e693f82af6ace42976",
-  "size": 33462262,
+  "version": "3.4.3",
+  "displayVersionName": "Version Cyber 3.4.3",
+  "packageUrl": "https://github.com/alexmilitaryvak-ux/rus-config-donetsk-updates/releases/download/rcd-3.4.3/RUS_Config_Donetsk_3.4.3_UPDATE.zip",
+  "sha256": "4e086ba96283ddbc776e5786123878c590b2b9c6c0d54f1f5519b007eaa12c63",
+  "size": 41833,
   "publishedAt": "2026-12-25",
   "notes": [
-    "ELRS Configurator → Прошивальщик RX открывает обновлённый ELRS Flash Tool. Интерфейс и esptool включены в пакет, установка Python не требуется."
+    "Обновлён интерфейс конфигуратора. В обычной теме добавлены плавные волны, в Cyber — цифровой дождь. Анимацию можно приостановить кнопкой «Фон».",
+    "Исправлено оформление таблиц, заголовков, вкладок PID, OSD, питания и системных индикаторов."
   ],
   "packages": [
     {
@@ -32,6 +33,13 @@
       "packageUrl": "https://github.com/alexmilitaryvak-ux/rus-config-donetsk-updates/releases/download/rcd-3.4.2/RUS_Config_Donetsk_3.4.2_UPDATE.zip",
       "sha256": "2595abbd91be13a6f4b3efbb33deda78094eb52dfbc615e693f82af6ace42976",
       "size": 33462262
+    },
+    {
+      "name": "Cyber UI",
+      "size": 41833,
+      "version": "3.4.3",
+      "sha256": "4e086ba96283ddbc776e5786123878c590b2b9c6c0d54f1f5519b007eaa12c63",
+      "packageUrl": "https://github.com/alexmilitaryvak-ux/rus-config-donetsk-updates/releases/download/rcd-3.4.3/RUS_Config_Donetsk_3.4.3_UPDATE.zip"
     }
   ]
 }
