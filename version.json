@@ -1,17 +1,37 @@
 {
-  "version": "3.4.1",
-  "displayVersionName": "Version Cyber 3.4.1",
-  "packageUrl": "https://github.com/alexmilitaryvak-ux/rus-config-donetsk-updates/releases/download/rcd-3.4.1/RUS_Config_Donetsk_3.4.1_UPDATE.zip",
-  "sha256": "9ac8b11765e32ac62ee88f65144f9920310a2355b7564d9407007a31f8681f34",
-  "size": 1533295603,
-  "cumulative": true,
-  "publishedAt": "2026-12-20",
+  "version": "3.4.2",
+  "displayVersionName": "Version Cyber 3.4.2",
+  "packageUrl": "https://github.com/alexmilitaryvak-ux/rus-config-donetsk-updates/releases/download/rcd-3.4.2/RUS_Config_Donetsk_3.4.2_UPDATE.zip",
+  "sha256": "2595abbd91be13a6f4b3efbb33deda78094eb52dfbc615e693f82af6ace42976",
+  "size": 33462262,
+  "publishedAt": "2026-12-25",
   "notes": [
-    "Исправлена ошибка распаковки INAV 8 на Windows из-за длинных путей. Можно обновляться сразу с предыдущих версий.",
-    "Накопительное обновление конфигуратора: текущие вкладки, Cyber-интерфейс и анимации.",
-    "В комплект включены INAV 7, 8 и 9 и их локальные ресурсы.",
-    "FC → RX: комплектный Python и библиотеки прошивальщика, без установки Python пользователем; исправлена двойная обработка ошибки запуска.",
-    "Включены текущие библиотеки интерфейса, инструменты и файлы офлайн-прошивок.",
-    "Без Товарища, его моделей, личной памяти и лицензий разработчика."
+    "ELRS Configurator → Прошивальщик RX открывает обновлённый ELRS Flash Tool. Интерфейс и esptool включены в пакет, установка Python не требуется."
+  ],
+  "packages": [
+    {
+      "version": "3.4.1",
+      "displayVersionName": "Version Cyber 3.4.1",
+      "packageUrl": "https://github.com/alexmilitaryvak-ux/rus-config-donetsk-updates/releases/download/rcd-3.4.1/RUS_Config_Donetsk_3.4.1_UPDATE.zip",
+      "sha256": "9ac8b11765e32ac62ee88f65144f9920310a2355b7564d9407007a31f8681f34",
+      "size": 1533295603,
+      "cumulative": true,
+      "publishedAt": "2026-12-20",
+      "notes": [
+        "Исправлена ошибка распаковки INAV 8 на Windows из-за длинных путей. Можно обновляться сразу с предыдущих версий.",
+        "Накопительное обновление конфигуратора: текущие вкладки, Cyber-интерфейс и анимации.",
+        "В комплект включены INAV 7, 8 и 9 и их локальные ресурсы.",
+        "FC → RX: комплектный Python и библиотеки прошивальщика, без установки Python пользователем; исправлена двойная обработка ошибки запуска.",
+        "Включены текущие библиотеки интерфейса, инструменты и файлы офлайн-прошивок.",
+        "Без Товарища, его моделей, личной памяти и лицензий разработчика."
+      ]
+    },
+    {
+      "version": "3.4.2",
+      "name": "ELRS Flash Tool",
+      "packageUrl": "https://github.com/alexmilitaryvak-ux/rus-config-donetsk-updates/releases/download/rcd-3.4.2/RUS_Config_Donetsk_3.4.2_UPDATE.zip",
+      "sha256": "2595abbd91be13a6f4b3efbb33deda78094eb52dfbc615e693f82af6ace42976",
+      "size": 33462262
+    }
   ]
 }
